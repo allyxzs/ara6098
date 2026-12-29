@@ -1,0 +1,10 @@
+name: ara6098
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Urban Life Chronicler — Diary of urban life by season (ARA 6098, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6098:
+    main: src/main.cr
